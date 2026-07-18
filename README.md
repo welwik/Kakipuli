@@ -1,1 +1,2 @@
-# Kakipuli
+hysteria2://UUoAsk2eM4@91.107.174.32:25810?security=tls&fm=%7B%22udp%22%3A%5B%7B%22settings%22%3A%7B%22password%22%3A%22T-ME-V2RayyNGvpn%22%7D%2C%22type%22%3A%22salamander%22%7D%5D%7D&sni=www.amd.com&pinSHA256=acc6131ab42c77173ab179a5ac5707ececd64387bfd8b34c531278b561485d27#Happkeyshub
+vless://612d16de-aebd-4738-829e-533dbfa9e936@new.akinamo.willbe.sinitk.outforyou.ir:20580?encryption=none&security=reality&sni=play.google.com&fp=chrome&pbk=gqjS9wwxycF16Qf02GDt1UrvdrF_neQgj1Crduo_xB0&sid=d5c1b9&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%C2%B7%20Falkenstein
